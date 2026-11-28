@@ -77,8 +77,8 @@ in
         "force group" = "jellyfin";
         "vfs objects" = "streams_xattr";
       };
-      "jellyfin-seagate5THDD" = {
-        "path" = "/mnt/seagate5THDD/jellyfin";
+      "jellyfin-seagate1THDD" = {
+        "path" = "/mnt/seagate1THDD/jellyfin";
         "browseable" = "yes";
         "available" = "yes";
         "read only" = "no";

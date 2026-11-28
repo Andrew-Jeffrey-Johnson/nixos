@@ -60,8 +60,8 @@ in
           },gid=${toString config.users.groups.users.gid}"
         ];
     };
-    fileSystems."/mnt/luminlapid-jellyfin-seagate5THDD" = {
-      device = "//10.0.0.183/jellyfin-seagate5THDD";
+    fileSystems."/mnt/luminlapid-jellyfin-seagate1THDD" = {
+      device = "//10.0.0.183/jellyfin-seagate1THDD";
       fsType = "cifs";
       options =
         let
