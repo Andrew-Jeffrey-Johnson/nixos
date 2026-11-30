@@ -2,7 +2,7 @@
 {
   description = "NixOS System Configuration";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
     # home-manager, used for managing user configuration
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
