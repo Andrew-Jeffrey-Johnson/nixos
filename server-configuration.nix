@@ -415,7 +415,7 @@ in
         ];
 
         # Nextcloud
-        environment.etc."nextcloud-admin-pass".text = "PWD";
+        #environment.etc."nextcloud-admin-pass".text = "PWD";
         services.nextcloud = {
           enable = true;
           package = pkgs.nextcloud35;
@@ -424,7 +424,7 @@ in
           home = "/nextcloud";
           datadir = "/var/lib/nextcloud";
           configureRedis = true;
-          config.adminpassFile = "/etc/nextcloud-admin-pass";
+          #config.adminpassFile = "/etc/nextcloud-admin-pass";
           config.dbtype = "sqlite";
           phpOptions = {
             "opcache.interned_strings_buffer" = "32";
