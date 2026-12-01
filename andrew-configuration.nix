@@ -26,6 +26,7 @@
         "libvirtd"
         "adbusers"
         "fuse"
+        "audio"
       ];
       shell = pkgs.zsh;
       uid = 1000;
@@ -137,6 +138,22 @@
   security.sudo-rs = {
     enable = true;
   };
+
+  # Increase memory limit for Ardour
+  security.pam.loginLimits = [
+    {
+      domain = "@audio";
+      item = "rtprio";
+      type = "-";
+      value = "95";
+    }
+    {
+      domain = "@audio";
+      item = "memlock";
+      type = "-";
+      value = "unlimited";
+    }
+  ];
 
   # Enable the OpenSSH daemon.
   services.openssh = {

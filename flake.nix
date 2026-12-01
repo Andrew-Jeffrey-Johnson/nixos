@@ -112,7 +112,7 @@
                   users = {
                     ave = ./ave-home-manager.nix;
                   };
-                  backupFileExtension = "backup";
+                  backupFileExtension = "bkup-home-manager-${toString inputs.self.lastModifiedDate}";
                 };
               }
             ];
