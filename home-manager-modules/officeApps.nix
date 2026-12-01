@@ -24,10 +24,10 @@ in
     # Options for modules imported in "imports" can be set here.
     home.packages = [
       # Office Programs
-      pkgs.libreoffice # Office suite
-      pkgs.hunspell # Spell-checker for libreoffice
-      pkgs.hunspellDicts.en_US-large # English dictionary for hunspell
-      pkgs.hyphenDicts.en-us # For hyphen
+      #pkgs.libreoffice # Office suite
+      #pkgs.hunspell # Spell-checker for libreoffice
+      #pkgs.hunspellDicts.en_US-large # English dictionary for hunspell
+      #pkgs.hyphenDicts.en-us # For hyphen
 
       # LaTeX Editor
       pkgs.texstudio
@@ -63,15 +63,15 @@ in
         # "clear": Value has no effect. Resets to factory defaults on each startup.
       };
       # Note taking
-      joplin-desktop = {
-        enable = false;
-        #settings = {
-        #  "markdown.plugin.mark" = true;
-        #  newNoteFocus = "title";
-        #  "sync.interval" = 600;
-        #  "sync.target" = 7;
-        #};
-      };
+      #joplin-desktop = {
+      #  enable = true;
+      #  #settings = {
+      #  #  "markdown.plugin.mark" = true;
+      #  #  newNoteFocus = "title";
+      #  #  "sync.interval" = 600;
+      #  #  "sync.target" = 7;
+      #  #};
+      #};
     };
   };
 

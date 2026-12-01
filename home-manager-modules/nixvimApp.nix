@@ -40,7 +40,7 @@ in
       pkgs.fd
       pkgs.lazygit
       pkgs.shfmt
-      pkgs.hadolint
+      #pkgs.hadolint
     ];
     programs.nixvim = {
       enable = true;
@@ -232,7 +232,7 @@ in
               "isort"
               "black"
             ];
-            docker = [ "hadolint" ];
+            #docker = [ "hadolint" ];
             # css = [ "prettier" ];
             # html = [ "prettier" ];
             # json = [ "prettier" ];
@@ -325,33 +325,33 @@ in
           pyright.enable = true; # Python
           marksman.enable = true; # Markdown
           nil_ls.enable = true; # Nix
-          dockerls.enable = true; # Docker
-          docker_compose_language_service.enable = true; # Docker compose
+          #dockerls.enable = true; # Docker
+          #docker_compose_language_service.enable = true; # Docker compose
           bashls.enable = true; # Bash
           yamlls.enable = true; # YAML
           terraformls.enable = true; # Terraform
           #ansiblels.enable = true; #Ansible
           nginx_language_server.enable = true; # Nginx
-          ltex = {
-            #LaTeX
-            # English and grammar
-            enable = true;
-            autostart = true;
-            filetypes = [
-              "norg"
-              "text"
-              "txt"
-              "latex"
-              "tex"
-              "html"
-              "xhtml"
-            ];
-            settings = {
-              additionalRules = {
-                languageModel = "~/nixos/ngrams/en";
-              };
-            };
-          };
+          #ltex = {
+          #  #LaTeX
+          #  # English and grammar
+          #  enable = true;
+          #  autostart = true;
+          #  filetypes = [
+          #    "norg"
+          #    "text"
+          #    "txt"
+          #    "latex"
+          #    "tex"
+          #    "html"
+          #    "xhtml"
+          #  ];
+          #  settings = {
+          #    additionalRules = {
+          #      languageModel = "~/nixos/ngrams/en";
+          #    };
+          #  };
+          #};
         };
       };
 
@@ -558,7 +558,7 @@ in
           json = [ "jsonlint" ];
           # markdown = [ "prettier" ];
           #ruby = ["rubyfmt"];
-          dockerfile = [ "hadolint" ];
+          #dockerfile = [ "hadolint" ];
           terraform = [ "tofu_fmt" ];
           tf = [ "tofu_fmt" ];
           bash = [ "shellcheck" ];
@@ -569,9 +569,9 @@ in
           lua = [ "selene" ];
         };
         linters = {
-          hadolint = {
-            cmd = "${pkgs.hadolint}/bin/hadolint";
-          };
+          #hadolint = {
+          #  cmd = "${pkgs.hadolint}/bin/hadolint";
+          #};
           #alejandra = {
           #  cmd = "${pkgs.alejandra}/bin/alejandra";
           #};

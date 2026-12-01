@@ -24,6 +24,7 @@ in
     home.packages = [
       pkgs.lmms-full
       pkgs.musescore
+      pkgs.ardour # digital audio workstation
     ];
   };
 

@@ -2,10 +2,12 @@
 {
   description = "NixOS System Configuration";
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    # Swap to a compressed file as soon as it's possible
+    #nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
     # home-manager, used for managing user configuration
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       # The `follows` keyword in inputs is used for inheritance.
       # Here, `inputs.nixpkgs` of home-manager is kept consistent with
       # the `inputs.nixpkgs` of the current flake,

@@ -21,13 +21,13 @@ in
     # Usually these depend on whether a user of this module chose to "enable" it
     # using the "option" above.
     # Options for modules imported in "imports" can be set here.
-    fonts.fontconfig.enable = true;
+    fonts.fontconfig.enable = false;
     home.packages = [
       # Nerdfonts
-      pkgs.nerd-fonts.jetbrains-mono
-      pkgs.nerd-fonts.fira-code
-      pkgs.font-awesome
-      pkgs.dejavu_fonts
+      #pkgs.nerd-fonts.jetbrains-mono
+      #pkgs.nerd-fonts.fira-code
+      #pkgs.font-awesome
+      #pkgs.dejavu_fonts
     ];
   };
 

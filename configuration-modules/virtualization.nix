@@ -22,10 +22,10 @@ in
     # Options for modules imported in "imports" can be set here.
     environment.systemPackages = [ ];
     # Install docker rootless
-    virtualisation.docker.rootless = {
-      enable = true;
-      setSocketVariable = true;
-    };
+    #virtualisation.docker.rootless = {
+    #  enable = true;
+    #  setSocketVariable = true;
+    #};
 
     # Install waydroid for running Android apps in containers
     virtualisation.waydroid.enable = true;
