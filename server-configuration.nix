@@ -819,9 +819,9 @@ in
               proxy_set_header  X-Forwarded-For $proxy_add_x_forwarded_for;
               proxy_pass_header Authorization;
             '';
-            "/search" = {
-              proxyPass = "http://localhost:8090/";
-            };
+          };
+          "/search" = {
+            proxyPass = "http://localhost:8090/";
           };
           # Note taking server
           "/joplin-andrew" = {
