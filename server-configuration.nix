@@ -820,9 +820,6 @@ in
               proxy_pass_header Authorization;
             '';
           };
-          "/search" = {
-            proxyPass = "http://localhost:8090/";
-          };
           # Note taking server
           "/joplin-andrew" = {
             root = "/"; # This is what the URL starts with
@@ -838,6 +835,16 @@ in
           #"/nextcloud/" = {
           #proxyPass = "http://127.0.0.163/";
           #};
+        };
+      };
+      "search.${domain}" = {
+        default = true;
+        forceSSL = true;
+        enableACME = true;
+        locations = {
+          "/search" = {
+            proxyPass = "http://localhost:8090/";
+          };
         };
       };
       "matrix.${domain}" =
