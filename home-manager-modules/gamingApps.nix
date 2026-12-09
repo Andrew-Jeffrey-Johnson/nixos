@@ -23,11 +23,17 @@ in
     # Options for modules imported in "imports" can be set here.
     home.packages = [
       pkgs.discord
+      pkgs.godot
       pkgs.luanti
       pkgs.prismlauncher # Minecraft
       # Wine
       pkgs.bottles
       pkgs.wineWow64Packages.full
+
+      # Emulation
+      #pkgs.retroarch
+      pkgs.dolphin-emu # Wii / Gamecube / Triforce
+      pkgs.melonds # Nintendo DS
     ];
     programs = {
       lutris = {
