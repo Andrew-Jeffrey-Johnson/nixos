@@ -838,7 +838,6 @@ in
         };
       };
       "search.${domain}" = {
-        default = true;
         forceSSL = true;
         enableACME = true;
         locations = {
