@@ -842,7 +842,7 @@ in
         forceSSL = true;
         enableACME = true;
         locations = {
-          "/search" = {
+          "/" = {
             proxyPass = "http://localhost:8090/";
           };
         };
