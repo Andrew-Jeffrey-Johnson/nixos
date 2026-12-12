@@ -124,12 +124,14 @@ in
         80
         443
         25565
+        8090 # Yacy
       ];
       allowedUDPPorts = [
         51820 # WireGuard
         80
         443
         25565
+        8090 # Yacy
       ];
     };
     # WireGuard VPN
