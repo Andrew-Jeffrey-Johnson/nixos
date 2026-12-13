@@ -271,6 +271,7 @@ in
       '')
       pkgs.kitty
       pkgs.inetutils
+      pkgs.jdk25_headless
     ];
   };
 
