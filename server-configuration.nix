@@ -93,6 +93,18 @@ in
         "force group" = "jellyfin";
         "vfs objects" = "streams_xattr";
       };
+      "jellyfin-seagate8THDD" = {
+        "path" = "/mnt/seagate8THDD/jellyfin";
+        "browseable" = "yes";
+        "available" = "yes";
+        "read only" = "no";
+        "guest ok" = "no";
+        "create mask" = "0665";
+        "directory mask" = "0775";
+        "force user" = "nixos";
+        "force group" = "jellyfin";
+        "vfs objects" = "streams_xattr";
+      };
     };
   };
   services.samba-wsdd = {
