@@ -26,6 +26,10 @@ in
     device = "/dev/disk/by-uuid/ecc2f68a-c709-46c4-acea-9dfab1d1705d";
     fsType = "ext4";
   };
+  fileSystems."/mnt/seagate8THDD" = {
+    device = "/dev/disk/by-uuid/afcc43f3-4abd-4b8d-b1ee-c5ff5bf020b4";
+    fsType = "ext4";
+  };
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
