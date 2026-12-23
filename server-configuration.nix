@@ -448,7 +448,7 @@ in
           phpOptions = {
             "opcache.interned_strings_buffer" = "32";
             "preview_max_filesize_image" = "-1";
-            "preview_max_memory" = "512";
+            "preview_max_memory" = "-1";
           };
           maxUploadSize = "999G";
           settings = {
@@ -469,7 +469,8 @@ in
               "OC\\Preview\\MarkDown"
               "OC\\Preview\\TXT"
               "OC\\Preview\\OpenDocument"
-              #"OC\\Preview\\MP4"
+              "OC\\Preview\\MP4"
+              "OC\\Preview\\MKV"
               "OC\\Preview\\Movie"
             ];
 
