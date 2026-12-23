@@ -473,6 +473,7 @@ in
               "OC\\Preview\\MP4"
               "OC\\Preview\\MKV"
               "OC\\Preview\\Movie"
+              "OC\Preview\RIFF"
             ];
 
             trusted_domains = [
