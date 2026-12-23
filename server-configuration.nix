@@ -474,6 +474,8 @@ in
               "OC\\Preview\\MKV"
               "OC\\Preview\\Movie"
               "OC\\Preview\\RIFF"
+              "OC\\Preview\\AVIF"
+              "OC\\Preview\\JXL"
             ];
 
             trusted_domains = [
