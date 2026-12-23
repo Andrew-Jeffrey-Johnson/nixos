@@ -431,6 +431,7 @@ in
         environment.systemPackages = [
           # Only add packages here if they cannot be added to user.blogger.packages
           # due to policy of least permissions
+          pkgs.ffmpeg
         ];
 
         # Nextcloud
