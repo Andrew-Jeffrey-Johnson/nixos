@@ -447,6 +447,8 @@ in
           config.dbtype = "sqlite";
           phpOptions = {
             "opcache.interned_strings_buffer" = "32";
+            "preview_max_filesize_image" = "-1";
+            "preview_max_memory" = "512";
           };
           maxUploadSize = "999G";
           settings = {
@@ -456,6 +458,20 @@ in
             log_type = "file";
             loglevel = 2; # User logins, file activites, warnings, errors, fatal errors.
             serverid = 0;
+            enabledPreviewProviders = [
+              "OC\\Preview\\PNG"
+              "OC\\Preview\\JPEG"
+              "OC\\Preview\\GIF"
+              "OC\\Preview\\BMP"
+              "OC\\Preview\\XBitmap"
+              "OC\\Preview\\Krita"
+              "OC\\Preview\\WebP"
+              "OC\\Preview\\MarkDown"
+              "OC\\Preview\\TXT"
+              "OC\\Preview\\OpenDocument"
+              "OC\\Preview\\MP4"
+            ];
+
             trusted_domains = [
               "cloud.${domain}"
               #"10.0.0.179"

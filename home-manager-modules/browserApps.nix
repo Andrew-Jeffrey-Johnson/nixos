@@ -61,11 +61,11 @@ in
           Preferences = {
             "browser.preferences.defaultPerformanceSettings.enabled" = false;
             "browser.startup.homepage" = "about:home";
-            "browser.toolbar.bookmarks.visibility" = "never";
-            "browser.toolbars.bookmarks.visibility" = "never";
-            "browser.urlbar.suggest.bookmark" = false;
-            "browser.urlbar.suggest.engines" = false;
-            "browser.urlbar.suggest.history" = false;
+            #"browser.toolbar.bookmarks.visibility" = "never";
+            #"browser.toolbars.bookmarks.visibility" = "never";
+            #"browser.urlbar.suggest.bookmark" = false;
+            #"browser.urlbar.suggest.engines" = false;
+            #"browser.urlbar.suggest.history" = false;
             "browser.urlbar.suggest.openpage" = false;
             "browser.urlbar.suggest.recentsearches" = false;
             "browser.urlbar.suggest.topsites" = false;

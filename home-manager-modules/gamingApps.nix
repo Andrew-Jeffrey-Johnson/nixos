@@ -26,6 +26,7 @@ in
       pkgs.godot
       pkgs.luanti
       pkgs.prismlauncher # Minecraft
+      pkgs.heroic # Generic launcher
       # Wine
       pkgs.bottles
       pkgs.wineWow64Packages.full
