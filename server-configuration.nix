@@ -469,7 +469,8 @@ in
               "OC\\Preview\\MarkDown"
               "OC\\Preview\\TXT"
               "OC\\Preview\\OpenDocument"
-              "OC\\Preview\\MP4"
+              #"OC\\Preview\\MP4"
+              "OC\\Preview\\Movie"
             ];
 
             trusted_domains = [
