@@ -192,6 +192,11 @@ in
             allowedIPs = [ "10.0.0.68/32" ];
           }
           {
+            # Andrew's Dell Laptop
+            publicKey = "vHqxk9NR0isoz6auBHmsm8Rt4neSaxzXbjN0g6Ny0kY=";
+            allowedIPs = [ "10.0.0.22/32" ];
+          }
+          {
             # Ave's Phone
             publicKey = "jWRnrWupWyWUQMJCvvQHeXMQCDgRNl2ZrCIXJnImCUg=";
             allowedIPs = [ "10.0.0.102/32" ];
