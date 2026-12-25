@@ -193,7 +193,7 @@ in
           }
           {
             # Andrew's Dell Laptop
-            publicKey = "vHqxk9NR0isoz6auBHmsm8Rt4neSaxzXbjN0g6Ny0kY=";
+            publicKey = "GzrMH8OVb70xsPVZXKza57C7I+kD/v+5Kk4LizRR5WU=";
             allowedIPs = [ "10.0.0.22/32" ];
           }
           {
